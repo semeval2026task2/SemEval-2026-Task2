@@ -93,7 +93,7 @@
   details[open] summary { margin-bottom: 10px; }
 </style>
 <div class="announcement" role="status" aria-live="polite">
-  🏆 <strong>We are happy to announce that we have won the Best Task Award at SemEval 2026!</strong> Thank you to all participants, organizers, and the SemEval committee for making this happen. <a href="https://aclanthology.org/2026.semeval-1.451/" target="_blank" rel="noopener noreferrer">Read the paper</a>
+  🏆 <strong>We are happy to announce that we have won the Best Task Description Paper Award at SemEval 2026!</strong> Thank you to all participants, organizers, and the SemEval committee for making this happen. <a href="https://aclanthology.org/2026.semeval-1.451/" target="_blank" rel="noopener noreferrer">Read the paper</a>
 </div>
 
 
