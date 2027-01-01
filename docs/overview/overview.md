@@ -201,8 +201,11 @@ This shared task aims to reduce this gap by introducing a **longitudinal** datas
 
 
 The data in this task consist of chronological texts (essays and feeling words) written by various people. Each text is associated with self‑reported **valence** (V) (0 – 4, highly negative to highly positive affect) and **arousal** (A) (0 – 2, low to high energy) scores.
-| ![](https://i.imgur.com/L1hODvI.png) | ![](https://i.imgur.com/8cb5KOI.png) |
-|-------------------------------------|-------------------------------------|
+
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; align-items: center; margin: 1em 0;">
+  <img src="https://i.imgur.com/L1hODvI.png" alt="Russell's affective circumplex model" style="width: 100%; height: auto; margin: 0;">
+  <img src="https://i.imgur.com/8cb5KOI.png" alt="Affective circumplex grid used for self-reporting affect" style="width: 100%; height: auto; margin: 0;">
+</div>
 
 <p style="font-size: 0.9em; color: #555; margin-top: 0.2em;">
   Figure 2: Left: Affective circumplex model reflecting the two-dimensional space of valence (pleasantness) and arousal (activation) used to describe emotions. Right: The affective circumplex grid used to self-report affect
